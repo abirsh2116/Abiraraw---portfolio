@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Abiraraw Chilot | Portfolio</title>
 
 <style>
@@ -25,58 +24,59 @@ body {
 header {
   background: #102b4e;
   padding: 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 header h2 {
   color: #38bdf8;
+  font-size: 28px;
+}
+
+nav {
+  margin-top: 15px;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  margin: 8px;
+  margin: 7px;
+  display: inline-block;
+}
+
+nav a:hover {
+  color: #38bdf8;
 }
 
 section {
   padding: 65px 8%;
+  scroll-margin-top: 100px;
 }
 
 .hero {
   text-align: center;
-  padding: 100px 20px;
+  padding: 80px 20px;
+}
+
+.profile-photo {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #38bdf8;
+  margin-bottom: 25px;
 }
 
 .hero h1 {
   font-size: 38px;
   color: #38bdf8;
+  margin: 15px 0;
 }
 
 .hero h3 {
   margin: 15px;
-}
-
-.profile-photo {
-  width: 160px;
-  height: 160px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 4px solid #38bdf8;
-  margin: 25px auto;
-  display: block;
-}
-
-.btn {
-  display: inline-block;
-  background: #0284c7;
-  color: white;
-  padding: 12px 25px;
-  border-radius: 8px;
-  text-decoration: none;
-  margin-top: 20px;
 }
 
 h2 {
@@ -104,25 +104,29 @@ h2 {
   border-radius: 7px;
 }
 
+.btn {
+  display: inline-block;
+  background: #0284c7;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 10px 5px;
+}
+
+.btn:hover {
+  background: #0369a1;
+}
+
+.project-link {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
 footer {
   text-align: center;
   background: #102b4e;
   padding: 25px;
-}
-
-@media(max-width:600px) {
-  header {
-    justify-content: center;
-    gap: 15px;
-  }
-
-  nav {
-    text-align: center;
-  }
-
-  .hero h1 {
-    font-size: 30px;
-  }
 }
 </style>
 </head>
@@ -151,7 +155,7 @@ footer {
 
   <h1>I'm Abiraraw Chilot</h1>
 
-  <h3>Information System Student</h3>
+  <h3>Information Systems Student</h3>
 
   <p>
     Learning Technology |
@@ -163,6 +167,12 @@ footer {
     Explore My Portfolio
   </a>
 
+  <a href="abiraraw-CV.pdf"
+     class="btn"
+     download>
+    Download My CV
+  </a>
+
 </section>
 
 <section id="about">
@@ -171,10 +181,12 @@ footer {
   <div class="card">
     <p>
       My name is Abiraraw Chilot.
-      I am an Information System student
+      I am an Information Systems student
       at the University of Gondar.
+
       I am passionate about technology,
       programming and web development.
+
       My goal is to improve my skills
       and build useful digital solutions.
     </p>
@@ -190,6 +202,7 @@ footer {
     <span>Java</span>
     <span>JavaScript (Learning)</span>
     <span>Problem Solving</span>
+    <span>Web Development</span>
   </div>
 </section>
 
@@ -198,17 +211,26 @@ footer {
 
   <div class="card">
     <h3>1. Ethiopian Calendar</h3>
-    <p>A project for displaying Ethiopian calendar dates.</p>
+    <p>
+      A project for displaying
+      Ethiopian calendar dates.
+    </p>
   </div>
 
   <div class="card">
     <h3>2. Gym Management System</h3>
-    <p>A Java project for managing gym information.</p>
+    <p>
+      A Java project for managing
+      gym information.
+    </p>
   </div>
 
   <div class="card">
     <h3>3. Student Attendance System</h3>
-    <p>A simple system for managing student attendance.</p>
+    <p>
+      A simple system for managing
+      student attendance.
+    </p>
   </div>
 </section>
 
@@ -216,14 +238,49 @@ footer {
   <h2>Contact Me</h2>
 
   <div class="card">
-    <p>Email: Add your email address here</p>
+
+    <p>
+      Email:
+      <a class="project-link"
+         href="mailto:abiraraw17@gmail.com">
+         abiraraw17@gmail.com
+      </a>
+    </p>
+
     <p>Location: Ethiopia</p>
-    <p>GitHub: github.com/abirsh2116</p>
+
+    <p>
+      GitHub:
+      <a class="project-link"
+         href="https://github.com/abirsh2116"
+         target="_blank">
+         My GitHub
+      </a>
+    </p>
+
+    <p>
+      LinkedIn:
+      <a class="project-link"
+         href="https://www.linkedin.com/in/abiraraw-chilot-909529418"
+         target="_blank">
+         My LinkedIn Profile
+      </a>
+    </p>
+
+    <a class="btn"
+       href="https://www.linkedin.com/in/abiraraw-chilot-909529418"
+       target="_blank">
+       Visit My LinkedIn
+    </a>
+
   </div>
 </section>
 
 <footer>
-  <p>© 2026 Abiraraw Chilot. All Rights Reserved.</p>
+  <p>
+    © 2026 Abiraraw Chilot.
+    All Rights Reserved.
+  </p>
 </footer>
 
 </body>
