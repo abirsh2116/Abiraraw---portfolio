@@ -1,1 +1,294 @@
-<html><body><script type="text/javascript" src="/aes.js" ></script><script>function toNumbers(d){var e=[];d.replace(/(..)/g,function(d){e.push(parseInt(d,16))});return e}function toHex(){for(var d=[],d=1==arguments.length&&arguments[0].constructor==Array?arguments[0]:arguments,e="",f=0;f<d.length;f++)e+=(16>d[f]?"0":"")+d[f].toString(16);return e.toLowerCase()}var a=toNumbers("f655ba9d09a112d4968c63579db590b4"),b=toNumbers("98344c2eee86c3994890592585b49f80"),c=toNumbers("338c0600220ad77fc5b522623e1715ff");document.cookie="__test="+toHex(slowAES.decrypt(c,2,a,b))+"; max-age=21600; expires=Thu, 31-Dec-37 23:55:55 GMT; path=/"; location.href="https://abiraraw-portfolio.kesug.com/assets/abiraraw-CV.pdf?i=1";</script><noscript>This site requires Javascript to work, please enable Javascript in your browser or use a browser with Javascript support</noscript></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Abiraraw Chilot - Professional CV</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #e8eef5;
+  color: #263445;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px #0002;
+}
+
+.header {
+  background: #102b4e;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.header h1 {
+  color: #38bdf8;
+  font-size: 30px;
+}
+
+.header p {
+  margin-top: 8px;
+}
+
+.photo {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #38bdf8;
+  margin-bottom: 12px;
+}
+
+.contact {
+  margin-top: 15px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.contact a {
+  color: #bae6fd;
+}
+
+section {
+  margin-top: 25px;
+}
+
+h2 {
+  color: #075985;
+  border-bottom: 2px solid #38bdf8;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  font-size: 19px;
+}
+
+.item {
+  margin-bottom: 14px;
+}
+
+.item h3 {
+  color: #102b4e;
+  font-size: 16px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.skills span {
+  background: #e0f2fe;
+  color: #075985;
+  padding: 7px 13px;
+  border-radius: 5px;
+}
+
+.download {
+  display: block;
+  margin: 25px auto;
+  padding: 13px 25px;
+  background: #0284c7;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+@media(max-width:600px) {
+  body { padding: 8px; }
+  .container { padding: 17px; }
+  .header { padding: 22px 10px; }
+}
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .container {
+    box-shadow: none;
+    border-radius: 0;
+    padding: 15px;
+  }
+
+  .download {
+    display: none;
+  }
+
+  section {
+    break-inside: avoid;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+
+<img
+src="IMG_20260214_214036_078.webp"
+alt="Abiraraw Chilot"
+class="photo">
+
+<h1>ABIRARAW CHILOT</h1>
+
+<p>Information Systems Student</p>
+
+<p>University of Gondar, Ethiopia</p>
+
+<div class="contact">
+<p>Email: abiraraw17@gmail.com</p>
+
+<p>LinkedIn:
+<a href="https://www.linkedin.com/in/abiraraw-chilot-909529418">
+My LinkedIn Profile
+</a>
+</p>
+
+<p>GitHub:
+<a href="https://github.com/abirsh2116">
+github.com/abirsh2116
+</a>
+</p>
+
+<p>Location: Ethiopia</p>
+</div>
+
+</header>
+
+<section>
+<h2>PROFESSIONAL SUMMARY</h2>
+
+<p>
+Motivated Information Systems student at the
+University of Gondar with an interest in web
+development, programming, and information
+technology. Familiar with HTML, CSS, and Java.
+Currently improving JavaScript and problem-solving
+skills. Eager to learn new technologies and
+contribute to practical projects.
+</p>
+</section>
+
+<section>
+<h2>EDUCATION</h2>
+
+<div class="item">
+<h3>University of Gondar</h3>
+<p>Field of Study: Information Systems</p>
+<p>Qualification: Undergraduate Student</p>
+<p>Location: Gondar, Ethiopia</p>
+</div>
+</section>
+
+<section>
+<h2>TECHNICAL SKILLS</h2>
+
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>Java</span>
+<span>JavaScript (Learning)</span>
+<span>Web Development</span>
+<span>Problem Solving</span>
+</div>
+</section>
+
+<section>
+<h2>ACADEMIC & PERSONAL PROJECTS</h2>
+
+<div class="item">
+<h3>1. Ethiopian Calendar Project</h3>
+<p>
+A web project designed to display Ethiopian
+calendar dates and improve practical web
+development skills.
+</p>
+</div>
+
+<div class="item">
+<h3>2. Gym Management System</h3>
+<p>
+A Java-based academic project focused on
+managing gym-related information.
+</p>
+</div>
+
+<div class="item">
+<h3>3. Student Attendance System</h3>
+<p>
+A simple system concept for managing and
+tracking student attendance.
+</p>
+</div>
+</section>
+
+<section>
+<h2>LANGUAGE SKILLS</h2>
+
+<ul>
+<li>Amharic</li>
+<li>English - Intermediate</li>
+</ul>
+</section>
+
+<section>
+<h2>CAREER OBJECTIVE</h2>
+
+<p>
+To develop my technical knowledge, gain practical
+experience, and build a successful career in
+Information Technology and Information Systems.
+</p>
+</section>
+
+<button class="download" onclick="window.print()">
+Download / Print CV
+</button>
+
+<div class="footer">
+<p>Abiraraw Chilot | Professional CV</p>
+</div>
+
+</div>
+
+</body>
+</html>
